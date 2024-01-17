@@ -1,6 +1,13 @@
+<img width="889" alt="Mobile - light" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/57fb112c-5d61-4bee-9b80-78d84c0159af">
+<img width="894" alt="Mobile - dark" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/54177423-3a63-4e46-8ec6-ccf039c7dd44">
+<img width="880" alt="Desktop - light" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/02bd9425-dca5-42a4-a338-95fbdf83a7f4">
+<img width="877" alt="Desktop - dark" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/8a51c0bc-b8a0-4b02-ae01-4af8e3c26408">
+
 # Elvira Ericsson <body>
 
-Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful blobs are floating around like lava that is supposed to make the website fun and appealing. 
+Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful b
+<img width="889" alt="Mobile - light" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/57fb112c-5d61-4bee-9b80-78d84c0159af">
+lobs are floating around like lava that is supposed to make the website fun and appealing. 
 
 ## Dark/light mode
 
