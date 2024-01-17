@@ -1,17 +1,21 @@
-# Dom.js
+# DOM Module
 
-The Dom.js module handles recurring dom manipulation. The module exports the `dom` constant containing several methods, documented below.
+Dom.js handles recurring DOM manipulation. The module exports the `dom` constant containing several methods, documented below.
 
-**How to Call the Methods**:
+## How to Use the Module
 
 ```Javascript
-const element = dom.create('div', );
+import { dom } from "./modules/dom.js";
+
+const element = dom.create('div');
 
 dom.createAndAppend(element, 'p', 'a-class-name', 'Hello World!')
 
 ```
 
-## create(tagName, [classes], [textContent])
+## Methods
+
+### create(tagName, [classes], [textContent])
 
 **Purpose**: Creates a dom element with the specified tag name, optional classes, and text.
 
@@ -37,7 +41,9 @@ const elemTwo = dom.create('p', ['oneClass', 'anotherClass'], 'Hello World, agai
 document.body.append(elemOne, elemTwo);
 ```
 
-## createAndAppend(parent, tagName, [classes], [textContent])
+---
+
+### createAndAppend(parent, tagName, [classes], [textContent])
 
 **Purpose**: Create a DOM element with optional classes and text content, then appends it to a specified parent DOM element.
 
@@ -48,6 +54,8 @@ document.body.append(elemOne, elemTwo);
 - `classes` [optional]: A string or array of strings containing classes to add to the element.
 - `textContent` [optional]: A string representing the text content of the element.
 
+**Returns**: A DOM element representing the created HTML element.
+
 **Throws**:
 
 - If `parent` is not a DOM element, it throwsn an error with the message: "ERROR: The 'parent' argument in dom.createAndAppend() must be a valid DOM element."
@@ -56,8 +64,7 @@ document.body.append(elemOne, elemTwo);
 **Usage Example**:
 
 ```Javascript
-const parent = dom.create('div');
 
-const elem = dom.createAndAppend(parent, 'p', '', 'Hello World!');
+const elem = dom.createAndAppend(document.body, 'p', '', 'Hello World!');
 
 ```
