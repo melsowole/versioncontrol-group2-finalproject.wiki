@@ -1,4 +1,4 @@
-#Elvira Ericsson <body>
+# Elvira Ericsson <body>
 
 Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful blobs are floating around like lava that is supposed to make the website fun and appealing. 
 
