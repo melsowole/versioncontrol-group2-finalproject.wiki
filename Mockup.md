@@ -5,9 +5,7 @@
 
 # Elvira Ericsson <body>
 
-Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful b
-<img width="889" alt="Mobile - light" src="https://github.com/melsowole/versioncontrol-group2-finalproject/assets/112814483/57fb112c-5d61-4bee-9b80-78d84c0159af">
-lobs are floating around like lava that is supposed to make the website fun and appealing. 
+Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful blobs are floating around like lava that is supposed to make the website fun and appealing. 
 
 ## Dark/light mode
 
