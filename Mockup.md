@@ -2,7 +2,9 @@
 
 Mockup inspired by space, lava lamps and neon. There are high contrast in colours which makes the website more accessable. The colorful blobs are floating around like lava that is supposed to make the website fun and appealing. 
 
-# Dark / light mode - The background and text-color switches from black to white. The blobs remain the same color and the borders on various boxes switch color from pink in white mode to orange in dark mode. The menu bar is lighter in light mode, and darker in dark mode.
+# Dark/light mode
+
+The background and text-color switches from black to white. The blobs remain the same color and the borders on various boxes switch color from pink in white mode to orange in dark mode. The menu bar is lighter in light mode, and darker in dark mode.
 
 ## Mobile 
 
