@@ -3,6 +3,9 @@ The contact page is a module designed to display contact information on our web 
 
 ## How the module is used
 import { dom } from "./dom.js";
+
+***
+
 export function contactPage()
 
 ## Contact Page
