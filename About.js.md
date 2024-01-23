@@ -16,37 +16,41 @@ export function aboutPage() {
 
 The '**aboutPage**' function creates the '**About**' section of the webapp. It integrates with the '**blobsFunctionality** function to enable interactive blob elements.
 
-### 1. **Creating the About section**
+### **Creating the About section**
 
 ```Javascript
 const aboutWrapper = dom.create('section', 'aboutSection');
 ```
 
-### 2. **Adding the heading**
+### **Adding the heading**
 
 ```Javascript
 const aboutH1El = dom.createAndAppend(aboutWrapper, 'h1', 'aboutH1', 'About');
 ```
 
-### 3. **Creating div container**
+### **Creating div container**
 
 ```Javascript
 const aboutDivEl = dom.createAndAppend(aboutWrapper, 'div', 'aboutDiv');
 ```
 
-### 4. **Adding subheading**
+### **Adding subheading**
 
 ```Javascript
 const aboutH2El = dom.createAndAppend(aboutDivEl, 'h2', 'aboutH2', 'Catch blobs to find out');
 ```
 
-### 5. **Blob functionality:** Calls the '**blobsFunctionality**' function to enable blobs. 
+### **Blob functionality:** 
+
+Calls the '**blobsFunctionality**' function to enable blobs. 
 
 ```Javascript
 blobsFunctionality();
 ```
 
-### 6. **Returning the About section:** The '**About**' section is returned, ready to be appended to the DOM.
+### **Returning the About section:** 
+
+The '**About**' section is returned, ready to be appended to the DOM.
 
 ```Javascript
 return aboutWrapper;
@@ -82,13 +86,17 @@ The **blobsFunctionality ** function sets eventlisteners on all the elements wit
 
 ## Events
 
-### 1. **Blob elements:** The function selects all elements with the '.**blob**' class and iterates over them. 
+### **Blob elements:** 
+
+The function selects all elements with the '.**blob**' class and iterates over them. 
 
 ```Javascript
 const blobs = document.querySelectorAll('.blob');
 ```
 
-### 2. **Event listener:** Every blob has an event listener that activates when the user interacts with the blobs.
+### **Event listener:** 
+
+Every blob has an event listener that activates when the user interacts with the blobs.
 
 ```Javascript
 blobs.forEach((blob, index) => {
@@ -98,13 +106,17 @@ blobs.forEach((blob, index) => {
 });
 ```
 
-### 3. **Condition:** If the page is not an 'about-page', the function exists without the following actions.
+### **Condition:** 
+
+If the page is not an 'about-page', the function exists without the following actions.
 
 ```Javascript
 if (!document.body.classList.contains('about-page')) return;
 ```
 
-### 4. **Previously clicked blobs:** If a blob has already been clicked, it goes back to its original form.
+### **Previously clicked blobs:** 
+
+If a blob has already been clicked, it goes back to its original form.
 
 ```Javascript
 const previouslyCLicked = document.querySelector('.clickedBlob');
@@ -113,7 +125,9 @@ if (previouslyClicked) {
 }
 ```
 
-### 5. **Clicked blob:** Currently clicked blob is given unique classes and its text content is shown.
+### **Clicked blob:** 
+
+Currently clicked blob is given unique classes and its text content is shown.
 
 ```Javascript
 blob.classList.add('blobClicked' + (index + 1));
