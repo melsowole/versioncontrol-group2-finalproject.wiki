@@ -42,7 +42,7 @@ That class then has specific style rules. For the blobs to be able to protrude t
 
 ## Text content
 
-The textcontent of the blobs also rise to the surface in this state using keyframes. In mobile view it slides in from the left, and in desktop view it slied in from the right. That is because of the position of the menu bar. 
+The text content of the blobs also rise to the surface in this state using keyframes. In mobile view it slides in from the left, and in desktop view it slied in from the right. That is because of the position of the menu bar. The text content is added using HTML.
 
 ```JavaScript
 @keyframes slideInFromLeft {
